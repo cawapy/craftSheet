@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram id="Ix6HSDQViUu0hpiFH22P" name="Seite-2">
-    <mxGraphModel dx="2020" dy="1351" grid="1" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1165" dy="778" grid="1" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -189,6 +189,12 @@
         </mxCell>
         <mxCell id="NkVtDDFWobblXn6ZUiUe-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;labelBackgroundColor=default;rotation=-45;textShadow=0;" value="&lt;b&gt;0. &lt;/b&gt;&lt;span style=&quot;color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Muster auf 5 oder 6 Bögen&lt;/span&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp; &amp;nbsp; A4 ausdrucken&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="200" x="200" y="72.19" as="geometry" />
+        </mxCell>
+        <mxCell id="7532x6QcWjvvbj0Qv_W2-1" parent="1" style="shape=image;imageAspect=0;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;image=data:image/png,iVBORw0KGgoAAAANSUhEUgAAAUgAAAFIBAMAAADAOnoAAAAABlBMVEUAAAD///+l2Z/dAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACZklEQVR42u3bSW7DMAwAwHyh//9sr0ERcRG80OnoEsBV7dGFoEn69fOABQkJCQkJCQkJCQkJCQkJCQkJCfk/kK9gve/5eLO3fZV7ZHsgISEhpyJXgBUk2x/9vXIdEhISciLyb3BdBeIMtTpU5TmQkJCQT0SmNwwOtvqFhISE/CZktC8qDERoSEhIyCcis5f9qCC6Cv6XVjAgISEhT0RGTaAjf0/riEFCQkKeiGwPFiWJcQbYGl6ChISEvBEZBfFqcruTGIeJMCQkJOQg5KcgXbm+e5Co0Q8JCQk5FRnhKkOenWtZowkSEhJyIjIKrtmHRFngzhJfSEhIyOnI6vB6NUBHxdZqcRUSEhJyErL6z90hz0/BPzoIJCQk5GRk9uK+emCEyZpWhxQHICEhIS9CVgbVdxtIXSAkJCTkNGTWjN8ZXooKrlvBHBISEnIIstsY6ibDGRoSEhJyIrKL7Q6CZsF9q4IBCQkJeSFyVTStJqxZgaAzGAoJCQk5ERk13rvF1uohtjtikJCQkDcgo4Z6lMBWhpEOrWBAQkJC3oyMhjIrzfco6LeLs5CQkJADkavgGr3sVz44WjWhtioYkJCQkDciO4E825MBs4IDJCQk5CRktqoJbvTRZSUBhoSEhJyKfAUrC8bRgFNniB4SEhJyOrJTCI2CfKUIsB3MISEhIW9GZg2hauLbKQ5sd8QgISEhByIrwThKgLPGPyQkJOS3ILsPz5pZpwRzSEhIyBOQWSIbgaLDZg19SEhIyCcgq82mSnDuFAVO6YhBQkJCHoycuCAhISEhISEhISEhISEhISEhISG/EvkLS3pVCJU4H2kAAAAASUVORK5CYII=;rotation=90;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="240" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="7532x6QcWjvvbj0Qv_W2-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;rotation=90;fontSize=11;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;font face=&quot;Inconsolata UltraCondensed&quot; style=&quot;&quot;&gt;github.com/&lt;/font&gt;&lt;span style=&quot;font-family: &amp;quot;Inconsolata UltraCondensed&amp;quot;; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;cawapy&lt;br&gt;&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;font-family: &amp;quot;Inconsolata UltraCondensed&amp;quot;; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;/&lt;/span&gt;&lt;span style=&quot;font-family: &amp;quot;Inconsolata UltraCondensed&amp;quot;; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;craftSheet/&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-family: &amp;quot;Inconsolata UltraCondensed&amp;quot;;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;blob/main/star.md&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="100" x="230" y="520" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
