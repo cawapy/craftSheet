@@ -1,3 +1,5 @@
+<!-- This is the landing page of the QR code imprinted in the craft sheet, do not move. -->
+
 # Star
 
 ## Craft Sheets
