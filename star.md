@@ -4,7 +4,7 @@
 
 The star consists of 5 or 6 elements.
 
-* [Large - 1 elements per A4 sheet](star.pdf)
-* [Small - 2 elements per A4 sheet](star2x.pdf)
+* [Large - 1 elements per A4 sheet](star/star.pdf)
+* [Small - 2 elements per A4 sheet](star/star2x.pdf)
 
-Source: [Star Craft Sheet drawio](star.drawio)
+Source: [Star Craft Sheet drawio](star/star.drawio)
