@@ -1,3 +1,4 @@
 # Craft Sheet
 
-## Star
+[Star](star.md)
+
